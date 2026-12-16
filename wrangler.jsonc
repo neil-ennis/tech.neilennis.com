@@ -5,6 +5,7 @@
   "routes": [
     { "pattern": "tech.neilennis.com", "custom_domain": true }
   ],
+  "previews": {},
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page",
